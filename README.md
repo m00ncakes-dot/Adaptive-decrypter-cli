@@ -34,12 +34,13 @@ Installation & Usage
 
     Clone the repository:
     git clone https://github.com/m00ncakes-dot/Adaptive-decrypter-cli.git
-
+    
     Navigate to the project directory:
     cd Adaptive-decrypter-cli
 
     Run the utility:
     python main.py
+    requires rich snd pyfiglet installed
 
 Roadmap (Future Updates)
 
